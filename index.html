@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>McFestival – Inclusão Cultural</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="McFestival – Festival multicultural com fins promocionais, educativos e comerciais." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="assets/banner.svg" alt="McFestival" class="logo" />
+        <h1>McFestival – Inclusão Cultural</h1>
+        <p class="tagline">Festival multicultural com fins promocionais, educativos e comerciais.</p>
+      </div>
+      <nav class="nav">
+        <a href="#inicio">Início</a>
+        <a href="#infos-gerais">Informações Gerais</a>
+        <a href="#programacao">Programação</a>
+        <a href="#vip">Área VIP</a>
+        <a href="#alimentos">Alimentos Exclusivos</a>
+        <a href="#inclusao">Inclusão e Acessibilidade</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <h2>Projeto de Evento: McFestival – Inclusão Cultural</h2>
+        <p class="lead">Proposta de festival multicultural com fins promocionais, educativos e comerciais</p>
+        <p><strong>Responsáveis:</strong> João Torres, Felipe Prado, Vitor Rufino, Arthur Araújo, Nicolas Bryan,– 1º MTEC em Administração</p>
+      </div>
+    </section>
+
+    <section id="infos-gerais" class="section alt">
+      <div class="container">
+        <h3>Informações Gerais do Evento</h3>
+        <p><strong>Tema:</strong> Inclusão cultural por meio de experiências gastronômicas, artísticas e educativas.</p>
+        <p><strong>Justificativa:</strong> A proposta visa promover o respeito à diversidade e ampliar o alcance da marca McDonald’s através de um evento acessível, com estratégias de engajamento cultural, responsabilidade social e retorno financeiro.</p>
+        <p><strong>Objetivo Geral:</strong> Realizar um festival temático voltado à valorização da diversidade cultural em espaço público, com apoio institucional e patrocínio privado.</p>
+        <p><strong>Objetivos Específicos:</strong></p>
+        <ul>
+          <li>Fortalecer a imagem da marca McDonald’s como inclusiva e inovadora.</li>
+          <li>Estimular o consumo de produtos temáticos e colecionáveis.</li>
+          <li>Oferecer experiências acessíveis e educativas para o público.</li>
+          <li>Gerar lucro a partir de receitas diretas e indiretas.</li>
+        </ul>
+        <p><strong>Nome do evento:</strong> McFestival – Sabores do Japão</p>
+        <p><strong>Local:</strong> Praça do Coreto (apoio da prefeitura)</p>
+        <p><strong>Duração:</strong> 2 dias (sábado e domingo)</p>
+        <p><strong>Entrada:</strong> Gratuita, com áreas pagas (R$ 30 a R$ 50)</p>
+        <p><strong>Estimativa de público:</strong> 50 mil pessoas (25 mil por dia)</p>
+        <p><strong>Apoios esperados:</strong> Prefeitura, patrocinadores e empresas parceiras</p>
+      </div>
+    </section>
+
+    <section id="programacao" class="section">
+      <div class="container">
+        <h3>Programação e Atividades</h3>
+        <h4>Gastronomia</h4>
+        <ul>
+          <li>Produtos McDonald's exclusivos (McLamen, McSushi Burger etc.)</li>
+          <li>Food trucks com pratos típicos do país homenageado</li>
+        </ul>
+        <h4>Cultura e Lazer</h4>
+        <ul>
+          <li>Shows de música e dança temática</li>
+          <li>Oficinas de origami, caligrafia e contação de lendas</li>
+          <li>Espaço infantil com personagens culturais</li>
+        </ul>
+        <h4>Área Premium (VIP)</h4>
+        <ul>
+          <li>Workshops com chefs convidados</li>
+          <li>Camarote com degustações</li>
+          <li>Exposição interativa</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="vip" class="section alt">
+      <div class="container">
+        <h3>Compra de Áreas VIP</h3>
+        <p>Acesse a área VIP para uma experiência exclusiva com workshops, degustações e camarotes confortáveis.</p>
+        <p>Preços: R$ 30 a R$ 50 por acesso.</p>
+        <button onclick="abrirCompraVIP()" class="btn primary">Comprar Área VIP</button>
+      </div>
+    </section>
+
+    <section id="alimentos" class="section">
+      <div class="container">
+        <h3>Alimentos Exclusivos</h3>
+        <p>Conheça os pratos especiais que serão oferecidos no McFestival:</p>
+        <ul>
+          <li><strong>McLamen:</strong> Combinação exclusiva de macarrão oriental com ingredientes especiais.</li>
+          <li><strong>McSushi Burger:</strong> Hambúrguer inspirado na culinária japonesa com toque único McDonald’s.</li>
+          <li><strong>Outros pratos típicos e bebidas temáticas disponíveis nos food trucks.</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="inclusao" class="section alt">
+      <div class="container">
+        <h3>Estratégia de Inclusão e Acessibilidade</h3>
+        <ul>
+          <li>Espaços adaptados para pessoas com deficiência.</li>
+          <li>Oficinas acessíveis para todas as faixas etárias.</li>
+          <li>Sinalização bilíngue (Português e idioma da cultura homenageada).</li>
+          <li>Preços acessíveis nas áreas pagas (de R$ 30 a R$ 50).</li>
+          <li>Materiais informativos sobre diversidade e cultura.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section id="contato" class="section">
+      <div class="container">
+        <h3>Contato</h3>
+        <p>Equipe do McFestival – responsável pelo projeto do grupo.</p>
+        <form id="contactForm" class="contact-form" onsubmit="return handleContact(event)">
+          <label>Nome<input type="text" id="nome" placeholder="Seu nome" required></label>
+          <label>Email<input type="email" id="email" placeholder="seu@exemplo.com" required></label>
+          <label>Mensagem<textarea id="mensagem" placeholder="Escreva sua mensagem" required></textarea></label>
+          <button class="btn primary" type="submit">Enviar mensagem</button>
+          <p id="formMsg" class="form-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Projeto McFestival – Trabalho de grupo. Local: Praça do Coreto.</p>
+    </div>
+  </footer>
+
+<script>
+function abrirCompraVIP(){
+  alert('A compra da Área VIP está em desenvolvimento. Em breve, uma plataforma será disponibilizada para reservar seu lugar!');
+}
+
+// Simulação de envio do formulário
+function handleContact(e){
+  e.preventDefault();
+  const nome = document.getElementById('nome').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const msgEl = document.getElementById('formMsg');
+  if(!nome || !email){ 
+    msgEl.textContent = 'Preencha nome e email.'; 
+    msgEl.style.color='crimson'; 
+    return false; 
+  }
+  msgEl.style.color = 'green';
+  msgEl.textContent = 'Mensagem enviada!';
+  setTimeout(()=>{ document.getElementById('contactForm').reset(); }, 1200);
+  return false;
+}
+</script>
+
+</body>
+</html>
